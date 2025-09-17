@@ -1,0 +1,80 @@
+<div class="login-container">
+  <!-- LEFT: illustration / faded with animations -->
+  <div class="login-left">
+    <div class="left-overlay"></div>
+
+    <div class="icon-wrapper">
+      <!-- change le src par ton svg/illustration -->
+      <img src="../../../../../../assets/images/security-icon.svg" alt="secure login" class="main-illustration" />
+      <h1 class="slogan">Connexion sécurisée</h1>
+      <p class="subtitle">Accédez à votre espace en toute confiance</p>
+    </div>
+
+    <!-- decorative animated orbs -->
+    <div class="floating-orbs">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+  </div>
+
+  <!-- RIGHT: card form -->
+  <div class="login-right">
+    <div class="login-card" @fadeIn>
+      <a href="https://www.sonelgaz.dz" target="_blank">
+        <img class="logo" src="../../../../../../assets/images/logo.png" alt="logo" />
+      </a>
+
+      <div class="login-header">
+        <h2>Connexion</h2>
+        <p class="welcome-message">Bienvenue, veuillez vous connecter</p>
+      </div>
+
+      <form class="login-form" [formGroup]="Loginform" (ngSubmit)="userlogged()">
+        <div class="input-field">
+          <label for="username">Nom d'utilisateur</label>
+          <input
+            id="username"
+            type="text"
+            placeholder="Entrez votre nom d'utilisateur"
+            formControlName="username"
+            class="glow-input"
+            [ngClass]="{'input-error': f['username'].errors && (f['username'].dirty || f['username'].touched)}" />
+          <div class="underline-animation"></div>
+          <div *ngIf="f['username'].errors && (f['username'].dirty || f['username'].touched)" class="error-message">
+            <div *ngIf="f['username'].errors['required']">Le nom d'utilisateur est requis</div>
+            <div *ngIf="f['username'].errors['minlength']">Minimum 3 caractères</div>
+          </div>
+        </div>
+
+        <div class="input-field">
+          <label for="password">Mot de passe</label>
+          <div class="password-wrapper">
+            <input
+              id="password"
+              [type]="fieldTextType ? 'text' : 'password'"
+              placeholder="Entrez votre mot de passe"
+              formControlName="password"
+              class="glow-input"
+              [ngClass]="{'input-error': f['password'].errors && (f['password'].dirty || f['password'].touched)}" />
+            <button type="button" class="toggle-btn" (click)="toggleFieldTextType()" aria-label="toggle password">
+                        </button>
+          </div>
+          <div class="underline-animation"></div>
+          <div *ngIf="f['password'].errors && (f['password'].dirty || f['password'].touched)" class="error-message">
+            <div *ngIf="f['password'].errors['required']">Le mot de passe est requis</div>
+            <div *ngIf="f['password'].errors['minlength']">Minimum 6 caractères</div>
+          </div>
+        </div>
+
+        <button type="submit" class="login-btn" [disabled]="Loginform.invalid">
+          Se connecter
+        </button>
+
+        <div *ngIf="isLoginFailed" class="error-message general-error">
+          {{ errorMessage }}
+        </div>
+      </form>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,120 @@
+.nav {
+  width: 100%;
+  background: #1e293b;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+.nav-mini {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+/* Section profil */
+.profil {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: 12px;
+}
+
+.profil-pic {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 2px solid #38bdf8;
+  object-fit: cover;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.username {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.details {
+  font-size: 12px;
+  color: #cbd5e1;
+}
+
+.role {
+  margin-right: 10px;
+  font-weight: 500;
+  color: #facc15;
+}
+
+.score {
+  margin-right: 10px;
+}
+
+.badge {
+  background: #22c55e;
+  padding: 2px 6px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: bold;
+  color: white;
+}
+
+/* Menu Options */
+.menu {
+  position: relative;
+}
+
+.item {
+  cursor: pointer;
+  position: relative;
+}
+
+.options-icon {
+  font-size: 20px;
+  padding: 5px;
+}
+
+.submenu {
+  position: absolute;
+  top: 35px;
+  right: 0;
+  background: #334155;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  display: none;
+  flex-direction: column;
+  min-width: 160px;
+  overflow: hidden;
+  z-index: 1000;
+}
+
+.item:hover .submenu {
+  display: flex;
+}
+
+.submenu-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+  color: white;
+  transition: background 0.3s ease;
+}
+
+.submenu-item:hover {
+  background: #475569;
+}
+
+.submenu-link {
+  color: white;
+  text-decoration: none;
+  flex: 1;
+}

@@ -40,3 +40,9 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# --- Angular SSR (ignored since you don't use SSR) ---
+/server.ts
+/main.server.ts
+/server.mjs
+/dist/**/server

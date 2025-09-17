@@ -1,0 +1,38 @@
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+<div class="card side-menu"
+     [class.expanded]="isHovered"
+     (mouseenter)="setHoverState(true)"
+     (mouseleave)="setHoverState(false)">
+
+  <!-- Logo -->
+  <div class="side-menu-header">
+    <img class="logo" src="assets/images/logo.png" alt="logo">
+  </div>
+
+  <!-- Menu content -->
+  <div class="menu-content">
+    <ul class="list">
+      <li routerLink="/index/users/list" routerLinkActive="active" class="element">
+        <i class="fa-solid fa-users"></i>
+        <p class="label">Utilisateurs</p>
+      </li>
+      <li routerLink="/index/domaines/list" routerLinkActive="active" class="element">
+        <i class="fa-solid fa-globe"></i>
+        <p class="label">Domaines</p>
+      </li>
+      <li routerLink="/index/specialites/list" routerLinkActive="active" class="element">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <p class="label">Spécialités</p>
+      </li>
+      <li routerLink="/index/modules/list" routerLinkActive="active" class="element">
+        <i class="fa-solid fa-book"></i>
+        <p class="label">Modules</p>
+      </li>
+      <li routerLink="/index/videos/list" routerLinkActive="active" class="element">
+        <i class="fa-solid fa-video"></i>
+        <p class="label">Vidéos</p>
+      </li>
+    </ul>
+  </div>
+</div>

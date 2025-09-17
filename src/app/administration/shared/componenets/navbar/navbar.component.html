@@ -1,0 +1,38 @@
+<div class="nav" >
+  <div class="nav-mini">
+
+    <!-- Profil avec photo, username, role, score et badge -->
+    <div class="profil" (click)="navigateToProfile()">
+      <img 
+        class="profil-pic" 
+        [src]="currentUser?.photoUrl || 'assets/images/default-avatar.png'" 
+        alt="Profil">
+      <div class="user-info">
+        <div class="username">{{ username || 'Utilisateur' }}</div>
+        <div class="details">
+          <span class="role">{{ currentUser?.role || 'Invité' }}</span>
+          <span class="score">Score: {{ currentUser?.score || 0 }}</span>
+          <span class="badge" *ngIf="currentUser?.badge">{{ currentUser?.badge }}</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menu d’options -->
+    <div class="menu">
+      <div class="item">
+        <i class="fa-solid fa-ellipsis-vertical options-icon"></i>
+        <div class="submenu">
+          <div class="submenu-item">
+            <i class="fa-solid fa-key"></i>
+            <a href="#" class="submenu-link" 
+               (click)="navigateToChangePassword(); $event.preventDefault()">Modifier MDP</a>
+          </div>
+          <div class="submenu-item">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <a href="#" class="submenu-link" (click)="logout()">Déconnexion</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
