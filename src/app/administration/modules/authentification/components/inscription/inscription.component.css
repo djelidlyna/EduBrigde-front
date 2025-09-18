@@ -1,0 +1,107 @@
+
+.inscription-container {
+  display: flex;
+  height: 100vh;
+}
+
+.inscription-container .left-panel {
+  flex: 1;
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.inscription-container .left-panel img {
+  max-width: 90%;
+  border-radius: 10px;
+}
+
+.inscription-container .right-panel {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: white;
+}
+
+.inscription-container .right-panel h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #333;
+}
+
+.inscription-container .right-panel .form-content {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.inscription-container .right-panel .form-content .form-row {
+  display: flex;
+  gap: 10px;
+}
+
+.inscription-container .right-panel .form-content .form-row input {
+  flex: 1;
+}
+
+.inscription-container .right-panel .form-content input,
+.inscription-container .right-panel .form-content select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.inscription-container .right-panel .form-content input:focus,
+.inscription-container .right-panel .form-content select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.inscription-container .right-panel .form-content button {
+  margin-top: 15px;
+  padding: 12px;
+  background: #007bff;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.inscription-container .right-panel .form-content button:hover {
+  background: #0056b3;
+}
+
+.inscription-container .right-panel .form-content button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.inscription-container .right-panel .arrow-container {
+  margin-top: 20px;
+  text-align: center;
+  color: #007bff;
+  animation: bounce 1.5s infinite;
+}
+
+.inscription-container .right-panel .arrow-container i {
+  font-size: 28px;
+}
+
+.inscription-container .right-panel .arrow-container p {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(10px);
+  }
+}

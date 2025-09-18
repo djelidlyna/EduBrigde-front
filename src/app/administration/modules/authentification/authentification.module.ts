@@ -10,9 +10,10 @@ import { HttpClientModule } from '@angular/common/http';
 // import { UserService } from '../users/services/user.service';
 import { ToastrService } from 'ngx-toastr';
 import { UserService } from '../user/service/user.service';
+import { InscriptionComponent } from './components/inscription/inscription.component';
 
 @NgModule({
-  declarations: [LoginComponent],
+  declarations: [LoginComponent,InscriptionComponent],
   imports: [
     CommonModule,
   
@@ -23,6 +24,6 @@ import { UserService } from '../user/service/user.service';
   
 
   ],
-  providers:[UserService,ToastrService]
+  providers:[UserService]
 })
 export class AuthentificationModule { }
